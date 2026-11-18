@@ -28,7 +28,7 @@ Ik heb gebruik gemaakt van tools als: [Playwright](https://github.com/SebBastiaa
 Met AI en de playwright tool heb ik in de [docs](https://github.com/SebBastiaans/Framework-experimenting/blob/main/eleventy-from-scratch-starter-files/tests/results/sveltekit/Playwright-test-SvelteKit.md) het uitgebreid uitgelegd.
 
 ### Speedlify
-<img width="1000" height="5000" alt="localhost_2830_site_toolgankelijk-dev-fdnd-nl-info_" src="https://github.com/user-attachments/assets/fcdc3a0f-9f99-461b-8dff-8226b9510ec2" />
+<img width="1000" height="5000" alt="localhost_2830_site_toolgankelijk-dev-fdnd-nl_" src="https://github.com/user-attachments/assets/4a3252e2-87ea-4e95-b29e-57ced11c7080" />
 
 
 ## Eleventy
@@ -37,7 +37,7 @@ Met AI en de playwright tool heb ik in de [docs](https://github.com/SebBastiaans
 Met AI en de playwright tool heb ik in de [docs](https://github.com/SebBastiaans/Framework-experimenting/blob/main/eleventy-from-scratch-starter-files/tests/results/eleventy/Playwright-test-Eleventy.md) het uitgebreid uitgelegd.
 
 ### Speedlify
-<img width="1000" height="5000" alt="localhost_2830_site_charming--kataifi--571cee-netlify-app-info_" src="https://github.com/user-attachments/assets/59697b88-597b-4206-a814-115690cc84a6" />
+<img width="1000" height="4600" alt="localhost_2830_site_eleventy----charming--kataifi--571cee-netlify-app_" src="https://github.com/user-attachments/assets/4f30cef6-110e-4671-b502-e62c5b0ec7b5" />
 
 
 ## React
