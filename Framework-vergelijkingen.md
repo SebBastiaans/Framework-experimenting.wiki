@@ -3,7 +3,10 @@ Ik heb gebruik gemaakt van tools als: [Playwright](https://github.com/SebBastiaa
 
 ## Inhoudsopgave
 
-- [Vergelijking scores](#vergelijking-scores)
+- [Vergelijking frameworks](#vergelijking-scores)
+  - [Conclusie](#conclusie)
+    - [Argumentatieschema](#argumentatieschema)
+
 - [Indivuele scores](#indivuele-scores)
   - [SvelteKit](#sveltekit)
     - [Playwright](#playwright)
